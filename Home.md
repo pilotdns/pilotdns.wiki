@@ -1,3 +1,3 @@
 Welcome to the pilotdns wiki!
 
-* [Introduction]
+* [Introduction - What is PilotDNS?](https://github.com/pilotdns/pilotdns/wiki/Introduction)
