@@ -1,3 +1,5 @@
-## Need help? ## 
+Join our community support channel on IRC:
 
-IRC:  irc.freenode.net #pilotdns
+#pilotdns on irc.freenode.net
+#pilotdns on irc.ircfreakz.net
+
